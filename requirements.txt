@@ -1,0 +1,7 @@
+flask
+anthropic
+requests
+google-api-python-client
+google-auth
+python-dotenv
+gunicorn
