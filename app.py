@@ -45,7 +45,7 @@ with open("claude_prompt.txt", "r", encoding="utf-8") as f:
 # Locally: a file named google-service-account.json (gitignored).
 # On Railway: the same JSON pasted into the GOOGLE_SERVICE_ACCOUNT_JSON variable.
 GOOGLE_SCOPES = [
-    "https://www.googleapis.com/auth/drive.file",
+    "https://www.googleapis.com/auth/drive",
     "https://www.googleapis.com/auth/spreadsheets",
 ]
 
